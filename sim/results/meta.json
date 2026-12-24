@@ -1,0 +1,102 @@
+{
+ "dropped_constant_signals": {
+  "mevcut": [
+   "car_mode",
+   "gear",
+   "headlight",
+   "left_signal",
+   "right_signal",
+   "underglow",
+   "battery",
+   "amp",
+   "volt",
+   "temp",
+   "estop",
+   "k_car_mode"
+  ],
+  "tumu (basvurudaki hali)": [
+   "car_mode",
+   "gear",
+   "headlight",
+   "left_signal",
+   "right_signal",
+   "underglow",
+   "battery",
+   "amp",
+   "volt",
+   "temp",
+   "estop",
+   "k_car_mode"
+  ],
+  "tumu + ortam komp.": [
+   "car_mode",
+   "gear",
+   "headlight",
+   "left_signal",
+   "right_signal",
+   "underglow",
+   "battery",
+   "amp",
+   "volt",
+   "temp",
+   "estop",
+   "k_car_mode"
+  ],
+  "tumu + ortam komp. + %25 zarf payi": [
+   "car_mode",
+   "gear",
+   "headlight",
+   "left_signal",
+   "right_signal",
+   "underglow",
+   "battery",
+   "amp",
+   "volt",
+   "temp",
+   "estop",
+   "k_car_mode"
+  ],
+  "tumu + ortam komp. + %25 pay + 12 sa egitim": [
+   "car_mode",
+   "gear",
+   "headlight",
+   "left_signal",
+   "right_signal",
+   "underglow",
+   "battery",
+   "amp",
+   "volt",
+   "temp",
+   "estop",
+   "k_car_mode"
+  ],
+  "tumu + ortam komp. + %25 pay + 12 sa egitim + 3 sa olcekleme": [
+   "car_mode",
+   "gear",
+   "headlight",
+   "left_signal",
+   "right_signal",
+   "underglow",
+   "battery",
+   "amp",
+   "volt",
+   "temp",
+   "estop",
+   "k_car_mode"
+  ],
+  "tumu + ortam komp. + %25 pay + 12 sa egitim + 3 sa olcekleme + 30 dk alarm kilidi": [
+   "car_mode",
+   "gear",
+   "headlight",
+   "left_signal",
+   "right_signal",
+   "underglow",
+   "battery",
+   "amp",
+   "volt",
+   "temp",
+   "estop",
+   "k_car_mode"
+  ]
+ }
+}

@@ -1,0 +1,169 @@
+signals,method,scenario,tespit,dogru,gecikme
+mevcut,board,F1,0,0,
+mevcut,board,F2,0,0,
+mevcut,board,F3,0,0,
+mevcut,board,F4,0,0,
+mevcut,board,F5,0,0,
+mevcut,board,F6,0,0,
+mevcut,board_env,F1,0,0,
+mevcut,board_env,F2,0,0,
+mevcut,board_env,F3,0,0,
+mevcut,board_env,F4,0,0,
+mevcut,board_env,F5,0,0,
+mevcut,board_env,F6,0,0,
+mevcut,env_only,F1,0,0,
+mevcut,env_only,F2,0,0,
+mevcut,env_only,F3,0,0,
+mevcut,env_only,F4,0,0,
+mevcut,env_only,F5,0,0,
+mevcut,env_only,F6,0,0,
+mevcut,single,F1,0,0,
+mevcut,single,F2,0,0,
+mevcut,single,F3,0,0,
+mevcut,single,F4,0,0,
+mevcut,single,F5,0,0,
+mevcut,single,F6,0,0,
+tumu (basvurudaki hali),board,F1,0,0,
+tumu (basvurudaki hali),board,F2,0,0,
+tumu (basvurudaki hali),board,F3,10,10,35.0
+tumu (basvurudaki hali),board,F4,0,0,
+tumu (basvurudaki hali),board,F5,0,0,
+tumu (basvurudaki hali),board,F6,0,0,
+tumu (basvurudaki hali),board_env,F1,8,8,266.25
+tumu (basvurudaki hali),board_env,F2,3,3,446.6666666666667
+tumu (basvurudaki hali),board_env,F3,7,7,30.0
+tumu (basvurudaki hali),board_env,F4,8,8,90.0
+tumu (basvurudaki hali),board_env,F5,8,8,58.75
+tumu (basvurudaki hali),board_env,F6,7,7,50.0
+tumu (basvurudaki hali),env_only,F1,8,8,266.25
+tumu (basvurudaki hali),env_only,F2,3,3,446.6666666666667
+tumu (basvurudaki hali),env_only,F3,7,7,30.0
+tumu (basvurudaki hali),env_only,F4,8,8,90.0
+tumu (basvurudaki hali),env_only,F5,8,8,58.75
+tumu (basvurudaki hali),env_only,F6,7,7,50.0
+tumu (basvurudaki hali),single,F1,0,0,
+tumu (basvurudaki hali),single,F2,0,0,
+tumu (basvurudaki hali),single,F3,0,0,
+tumu (basvurudaki hali),single,F4,0,0,
+tumu (basvurudaki hali),single,F5,0,0,
+tumu (basvurudaki hali),single,F6,0,0,
+tumu + ortam komp.,board,F1,0,0,
+tumu + ortam komp.,board,F2,0,0,
+tumu + ortam komp.,board,F3,10,10,32.0
+tumu + ortam komp.,board,F4,5,1,258.0
+tumu + ortam komp.,board,F5,0,0,
+tumu + ortam komp.,board,F6,0,0,
+tumu + ortam komp.,board_env,F1,10,9,263.0
+tumu + ortam komp.,board_env,F2,3,2,396.6666666666667
+tumu + ortam komp.,board_env,F3,10,10,30.0
+tumu + ortam komp.,board_env,F4,10,10,92.0
+tumu + ortam komp.,board_env,F5,10,10,58.0
+tumu + ortam komp.,board_env,F6,10,10,53.0
+tumu + ortam komp.,env_only,F1,10,9,263.0
+tumu + ortam komp.,env_only,F2,3,2,396.6666666666667
+tumu + ortam komp.,env_only,F3,10,10,30.0
+tumu + ortam komp.,env_only,F4,10,10,92.0
+tumu + ortam komp.,env_only,F5,10,10,58.0
+tumu + ortam komp.,env_only,F6,10,10,53.0
+tumu + ortam komp.,single,F1,0,0,
+tumu + ortam komp.,single,F2,0,0,
+tumu + ortam komp.,single,F3,0,0,
+tumu + ortam komp.,single,F4,1,0,270.0
+tumu + ortam komp.,single,F5,0,0,
+tumu + ortam komp.,single,F6,0,0,
+tumu + ortam komp. + %25 pay + 12 sa egitim,board,F1,0,0,
+tumu + ortam komp. + %25 pay + 12 sa egitim,board,F2,0,0,
+tumu + ortam komp. + %25 pay + 12 sa egitim,board,F3,10,10,31.0
+tumu + ortam komp. + %25 pay + 12 sa egitim,board,F4,7,3,220.0
+tumu + ortam komp. + %25 pay + 12 sa egitim,board,F5,1,1,170.0
+tumu + ortam komp. + %25 pay + 12 sa egitim,board,F6,1,1,160.0
+tumu + ortam komp. + %25 pay + 12 sa egitim,board_env,F1,10,10,348.0
+tumu + ortam komp. + %25 pay + 12 sa egitim,board_env,F2,0,0,
+tumu + ortam komp. + %25 pay + 12 sa egitim,board_env,F3,10,10,31.0
+tumu + ortam komp. + %25 pay + 12 sa egitim,board_env,F4,10,10,99.0
+tumu + ortam komp. + %25 pay + 12 sa egitim,board_env,F5,10,10,58.0
+tumu + ortam komp. + %25 pay + 12 sa egitim,board_env,F6,10,10,58.0
+tumu + ortam komp. + %25 pay + 12 sa egitim,env_only,F1,10,10,348.0
+tumu + ortam komp. + %25 pay + 12 sa egitim,env_only,F2,0,0,
+tumu + ortam komp. + %25 pay + 12 sa egitim,env_only,F3,10,10,37.0
+tumu + ortam komp. + %25 pay + 12 sa egitim,env_only,F4,10,10,99.0
+tumu + ortam komp. + %25 pay + 12 sa egitim,env_only,F5,10,10,58.0
+tumu + ortam komp. + %25 pay + 12 sa egitim,env_only,F6,10,10,58.0
+tumu + ortam komp. + %25 pay + 12 sa egitim,single,F1,0,0,
+tumu + ortam komp. + %25 pay + 12 sa egitim,single,F2,0,0,
+tumu + ortam komp. + %25 pay + 12 sa egitim,single,F3,0,0,
+tumu + ortam komp. + %25 pay + 12 sa egitim,single,F4,3,2,433.3333333333333
+tumu + ortam komp. + %25 pay + 12 sa egitim,single,F5,0,0,
+tumu + ortam komp. + %25 pay + 12 sa egitim,single,F6,0,0,
+tumu + ortam komp. + %25 pay + 12 sa egitim + 3 sa olcekleme,board,F1,0,0,
+tumu + ortam komp. + %25 pay + 12 sa egitim + 3 sa olcekleme,board,F2,0,0,
+tumu + ortam komp. + %25 pay + 12 sa egitim + 3 sa olcekleme,board,F3,10,10,35.0
+tumu + ortam komp. + %25 pay + 12 sa egitim + 3 sa olcekleme,board,F4,2,0,255.0
+tumu + ortam komp. + %25 pay + 12 sa egitim + 3 sa olcekleme,board,F5,0,0,
+tumu + ortam komp. + %25 pay + 12 sa egitim + 3 sa olcekleme,board,F6,0,0,
+tumu + ortam komp. + %25 pay + 12 sa egitim + 3 sa olcekleme,board_env,F1,10,10,348.0
+tumu + ortam komp. + %25 pay + 12 sa egitim + 3 sa olcekleme,board_env,F2,0,0,
+tumu + ortam komp. + %25 pay + 12 sa egitim + 3 sa olcekleme,board_env,F3,10,10,34.0
+tumu + ortam komp. + %25 pay + 12 sa egitim + 3 sa olcekleme,board_env,F4,10,10,99.0
+tumu + ortam komp. + %25 pay + 12 sa egitim + 3 sa olcekleme,board_env,F5,10,10,58.0
+tumu + ortam komp. + %25 pay + 12 sa egitim + 3 sa olcekleme,board_env,F6,10,10,58.0
+tumu + ortam komp. + %25 pay + 12 sa egitim + 3 sa olcekleme,env_only,F1,10,10,348.0
+tumu + ortam komp. + %25 pay + 12 sa egitim + 3 sa olcekleme,env_only,F2,0,0,
+tumu + ortam komp. + %25 pay + 12 sa egitim + 3 sa olcekleme,env_only,F3,10,10,37.0
+tumu + ortam komp. + %25 pay + 12 sa egitim + 3 sa olcekleme,env_only,F4,10,10,99.0
+tumu + ortam komp. + %25 pay + 12 sa egitim + 3 sa olcekleme,env_only,F5,10,10,58.0
+tumu + ortam komp. + %25 pay + 12 sa egitim + 3 sa olcekleme,env_only,F6,10,10,58.0
+tumu + ortam komp. + %25 pay + 12 sa egitim + 3 sa olcekleme,single,F1,0,0,
+tumu + ortam komp. + %25 pay + 12 sa egitim + 3 sa olcekleme,single,F2,0,0,
+tumu + ortam komp. + %25 pay + 12 sa egitim + 3 sa olcekleme,single,F3,0,0,
+tumu + ortam komp. + %25 pay + 12 sa egitim + 3 sa olcekleme,single,F4,0,0,
+tumu + ortam komp. + %25 pay + 12 sa egitim + 3 sa olcekleme,single,F5,0,0,
+tumu + ortam komp. + %25 pay + 12 sa egitim + 3 sa olcekleme,single,F6,0,0,
+tumu + ortam komp. + %25 pay + 12 sa egitim + 3 sa olcekleme + 30 dk alarm kilidi,board,F1,0,0,
+tumu + ortam komp. + %25 pay + 12 sa egitim + 3 sa olcekleme + 30 dk alarm kilidi,board,F2,0,0,
+tumu + ortam komp. + %25 pay + 12 sa egitim + 3 sa olcekleme + 30 dk alarm kilidi,board,F3,10,10,35.0
+tumu + ortam komp. + %25 pay + 12 sa egitim + 3 sa olcekleme + 30 dk alarm kilidi,board,F4,2,0,255.0
+tumu + ortam komp. + %25 pay + 12 sa egitim + 3 sa olcekleme + 30 dk alarm kilidi,board,F5,0,0,
+tumu + ortam komp. + %25 pay + 12 sa egitim + 3 sa olcekleme + 30 dk alarm kilidi,board,F6,0,0,
+tumu + ortam komp. + %25 pay + 12 sa egitim + 3 sa olcekleme + 30 dk alarm kilidi,board_env,F1,10,10,348.0
+tumu + ortam komp. + %25 pay + 12 sa egitim + 3 sa olcekleme + 30 dk alarm kilidi,board_env,F2,0,0,
+tumu + ortam komp. + %25 pay + 12 sa egitim + 3 sa olcekleme + 30 dk alarm kilidi,board_env,F3,10,10,34.0
+tumu + ortam komp. + %25 pay + 12 sa egitim + 3 sa olcekleme + 30 dk alarm kilidi,board_env,F4,10,10,99.0
+tumu + ortam komp. + %25 pay + 12 sa egitim + 3 sa olcekleme + 30 dk alarm kilidi,board_env,F5,10,10,58.0
+tumu + ortam komp. + %25 pay + 12 sa egitim + 3 sa olcekleme + 30 dk alarm kilidi,board_env,F6,10,10,58.0
+tumu + ortam komp. + %25 pay + 12 sa egitim + 3 sa olcekleme + 30 dk alarm kilidi,env_only,F1,10,10,348.0
+tumu + ortam komp. + %25 pay + 12 sa egitim + 3 sa olcekleme + 30 dk alarm kilidi,env_only,F2,0,0,
+tumu + ortam komp. + %25 pay + 12 sa egitim + 3 sa olcekleme + 30 dk alarm kilidi,env_only,F3,10,10,37.0
+tumu + ortam komp. + %25 pay + 12 sa egitim + 3 sa olcekleme + 30 dk alarm kilidi,env_only,F4,10,10,99.0
+tumu + ortam komp. + %25 pay + 12 sa egitim + 3 sa olcekleme + 30 dk alarm kilidi,env_only,F5,10,10,58.0
+tumu + ortam komp. + %25 pay + 12 sa egitim + 3 sa olcekleme + 30 dk alarm kilidi,env_only,F6,10,10,58.0
+tumu + ortam komp. + %25 pay + 12 sa egitim + 3 sa olcekleme + 30 dk alarm kilidi,single,F1,0,0,
+tumu + ortam komp. + %25 pay + 12 sa egitim + 3 sa olcekleme + 30 dk alarm kilidi,single,F2,0,0,
+tumu + ortam komp. + %25 pay + 12 sa egitim + 3 sa olcekleme + 30 dk alarm kilidi,single,F3,0,0,
+tumu + ortam komp. + %25 pay + 12 sa egitim + 3 sa olcekleme + 30 dk alarm kilidi,single,F4,0,0,
+tumu + ortam komp. + %25 pay + 12 sa egitim + 3 sa olcekleme + 30 dk alarm kilidi,single,F5,0,0,
+tumu + ortam komp. + %25 pay + 12 sa egitim + 3 sa olcekleme + 30 dk alarm kilidi,single,F6,0,0,
+tumu + ortam komp. + %25 zarf payi,board,F1,0,0,
+tumu + ortam komp. + %25 zarf payi,board,F2,0,0,
+tumu + ortam komp. + %25 zarf payi,board,F3,10,10,32.0
+tumu + ortam komp. + %25 zarf payi,board,F4,5,1,258.0
+tumu + ortam komp. + %25 zarf payi,board,F5,0,0,
+tumu + ortam komp. + %25 zarf payi,board,F6,0,0,
+tumu + ortam komp. + %25 zarf payi,board_env,F1,10,10,348.0
+tumu + ortam komp. + %25 zarf payi,board_env,F2,0,0,
+tumu + ortam komp. + %25 zarf payi,board_env,F3,10,10,31.0
+tumu + ortam komp. + %25 zarf payi,board_env,F4,10,10,96.0
+tumu + ortam komp. + %25 zarf payi,board_env,F5,10,10,58.0
+tumu + ortam komp. + %25 zarf payi,board_env,F6,10,10,56.0
+tumu + ortam komp. + %25 zarf payi,env_only,F1,10,10,348.0
+tumu + ortam komp. + %25 zarf payi,env_only,F2,0,0,
+tumu + ortam komp. + %25 zarf payi,env_only,F3,10,10,32.0
+tumu + ortam komp. + %25 zarf payi,env_only,F4,10,10,96.0
+tumu + ortam komp. + %25 zarf payi,env_only,F5,10,10,58.0
+tumu + ortam komp. + %25 zarf payi,env_only,F6,10,10,56.0
+tumu + ortam komp. + %25 zarf payi,single,F1,0,0,
+tumu + ortam komp. + %25 zarf payi,single,F2,0,0,
+tumu + ortam komp. + %25 zarf payi,single,F3,0,0,
+tumu + ortam komp. + %25 zarf payi,single,F4,1,0,270.0
+tumu + ortam komp. + %25 zarf payi,single,F5,0,0,
+tumu + ortam komp. + %25 zarf payi,single,F6,0,0,

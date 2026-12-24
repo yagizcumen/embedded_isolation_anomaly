@@ -1,0 +1,108 @@
+VERSION ""
+
+NS_ :
+	BA_DEF_
+	BA_
+	BA_DEF_DEF_
+	CM_
+
+BS_:
+
+BU_: Motor_sur N3_Direksiyon N1_On_ayd N2_Pedal N4_On_panel N5_Arka_ayd N6_Ana_kart BMS
+
+BO_ 538 ARKA_AKS_DURUM: 6 Motor_sur
+ SG_ car_mode : 0|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ gear : 2|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ brake : 3|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ headlight : 4|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ left_signal : 5|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ right_signal : 6|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ underglow : 7|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ steering_value : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ battery : 16|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ amp : 18|3@1+ (1,0) [0|7] "" Vector__XXX
+ SG_ volt : 21|3@1+ (1,0) [0|7] "" Vector__XXX
+ SG_ vel : 24|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ temp : 28|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ cpu : 32|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ gpu : 36|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ estop : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 2015 KONTROL: 2 N3_Direksiyon
+ SG_ k_car_mode : 0|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ steering_pot : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 769 N1_DURUM: 8 N1_On_ayd
+ SG_ n1_rail_5v : 0|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ n1_led_akim : 16|16@1+ (0.001,0) [0|65.535] "A" Vector__XXX
+ SG_ n1_sicaklik : 32|8@1+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+
+BO_ 770 N2_DURUM: 8 N2_Pedal
+ SG_ n2_gaz_konum : 0|16@1+ (0.1,0) [0|6553.5] "%" Vector__XXX
+ SG_ n2_fren_komut : 16|8@1+ (0.5,0) [0|127.5] "%" Vector__XXX
+ SG_ n2_fren_konum : 24|16@1+ (0.1,0) [0|6553.5] "%" Vector__XXX
+ SG_ n2_fren_akim : 40|16@1+ (0.001,0) [0|65.535] "A" Vector__XXX
+ SG_ n2_sicaklik : 56|8@1+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+
+BO_ 771 N3_DURUM: 8 N3_Direksiyon
+ SG_ n3_komut_aci : 0|16@1- (0.01,0) [-327.68|327.67] "deg" Vector__XXX
+ SG_ n3_konum_aci : 16|16@1- (0.01,0) [-327.68|327.67] "deg" Vector__XXX
+ SG_ n3_motor_akim : 32|16@1+ (0.001,0) [0|65.535] "A" Vector__XXX
+ SG_ n3_motor_sicaklik : 48|8@1+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+
+BO_ 772 N4_DURUM: 8 N4_On_panel
+ SG_ n4_rail_5v : 0|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ n4_sicaklik : 16|8@1+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ n4_cpu_yuk : 24|8@1+ (0.5,0) [0|127.5] "%" Vector__XXX
+
+BO_ 773 N5_DURUM: 8 N5_Arka_ayd
+ SG_ n5_rail_5v : 0|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ n5_led_akim : 16|16@1+ (0.001,0) [0|65.535] "A" Vector__XXX
+ SG_ n5_role_sicaklik : 32|8@1+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+
+BO_ 774 N6_DURUM: 8 N6_Ana_kart
+ SG_ n6_rail_12v : 0|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ n6_rail_5v : 16|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ n6_sicaklik : 32|8@1+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ n6_dongu_suresi : 40|16@1+ (0.01,0) [0|655.35] "ms" Vector__XXX
+
+BO_ 784 MOTOR_DURUM: 8 Motor_sur
+ SG_ m_teker_rpm : 0|16@1- (0.1,0) [-3276.8|3276.7] "rpm" Vector__XXX
+ SG_ m_akim : 16|16@1- (0.1,0) [-3276.8|3276.7] "A" Vector__XXX
+ SG_ m_gerilim : 32|16@1+ (0.01,0) [0|655.35] "V" Vector__XXX
+ SG_ m_sicaklik : 48|8@1+ (1,-40) [-40|215] "degC" Vector__XXX
+
+BO_ 800 BMS_DURUM: 8 BMS
+ SG_ bms_gerilim : 0|16@1+ (0.01,0) [0|655.35] "V" Vector__XXX
+ SG_ bms_akim : 16|16@1- (0.1,0) [-3276.8|3276.7] "A" Vector__XXX
+ SG_ bms_hucre_fark : 32|16@1+ (1,0) [0|65535] "mV" Vector__XXX
+ SG_ bms_sicaklik : 48|8@1+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+
+CM_ SG_ 538 car_mode "0 kumanda, 1 pedal, 2 PID";
+CM_ SG_ 538 left_signal "mod 2'de hic set edilmez";
+CM_ SG_ 538 right_signal "mod 2'de hic set edilmez";
+CM_ SG_ 538 steering_value "direksiyon KOMUTU, 127 orta, 0 tam sag, 255 tam sol";
+CM_ SG_ 538 battery "hic doldurulmuyor (hep 0)";
+CM_ SG_ 538 amp "hic doldurulmuyor (hep 0)";
+CM_ SG_ 538 volt "hic doldurulmuyor (hep 0)";
+CM_ SG_ 538 vel "(int)|v[m/s]| / 2, 15'te doyar";
+CM_ SG_ 538 temp "hic doldurulmuyor (hep 0)";
+CM_ SG_ 538 cpu "Jetson'dan 'C' (0-15)";
+CM_ SG_ 538 gpu "Jetson'dan 'G' (0-15)";
+CM_ BO_ 538 "vehicle.c::veh_build_status_frame";
+CM_ SG_ 2015 k_car_mode "bayt 0 = package1 yerlesimi";
+CM_ SG_ 2015 steering_pot "direksiyon potansiyometresi (olcum)";
+CM_ BO_ 2015 "gonderen ve periyot VARSAYIM (kodda yok)";
+
+BA_DEF_ BO_ "GenMsgCycleTime" INT 0 65535;
+BA_DEF_DEF_ "GenMsgCycleTime" 0;
+BA_ "GenMsgCycleTime" BO_ 538 50;
+BA_ "GenMsgCycleTime" BO_ 2015 50;
+BA_ "GenMsgCycleTime" BO_ 769 100;
+BA_ "GenMsgCycleTime" BO_ 770 100;
+BA_ "GenMsgCycleTime" BO_ 771 100;
+BA_ "GenMsgCycleTime" BO_ 772 100;
+BA_ "GenMsgCycleTime" BO_ 773 100;
+BA_ "GenMsgCycleTime" BO_ 774 100;
+BA_ "GenMsgCycleTime" BO_ 784 100;
+BA_ "GenMsgCycleTime" BO_ 800 100;

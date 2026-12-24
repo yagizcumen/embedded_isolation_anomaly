@@ -1,0 +1,490 @@
+VERSION ""
+
+
+NS_ : 
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: PC_ROS2 N1_On_ayd N2_Pedal N3_Direksiyon N4_On_panel N5_Arka_ayd N6_Ana_kart VESC BMS Motor_sur_0000 Motor_sur_0000
+
+
+BO_ 538 ARKA_AKS_DURUM: 6 Motor_sur_0000
+ SG_ estop : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ gpu : 36|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ cpu : 32|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ temp : 28|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ vel : 24|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ volt : 21|3@1+ (1,0) [0|7] "" Vector__XXX
+ SG_ amp : 18|3@1+ (1,0) [0|7] "" Vector__XXX
+ SG_ battery : 16|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ steering_value : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ underglow : 7|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ right_signal : 6|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ left_signal : 5|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ headlight : 4|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ brake : 3|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ gear : 2|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ car_mode : 0|2@1+ (1,0) [0|3] "" Vector__XXX
+
+BO_ 2015 KONTROL: 2 N3_Direksiyon
+ SG_ steering_pot : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ k_car_mode : 0|2@1+ (1,0) [0|3] "" Vector__XXX
+
+BO_ 769 N1_DURUM: 8 N1_On_ayd
+ SG_ n1_sicaklik : 32|8@1+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ n1_led_akim : 16|16@1+ (0.001,0) [0|65.535] "A" Vector__XXX
+ SG_ n1_rail_5v : 0|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+
+BO_ 770 N2_DURUM: 8 N2_Pedal
+ SG_ n2_sicaklik : 56|8@1+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ n2_fren_akim : 40|16@1+ (0.001,0) [0|65.535] "A" Vector__XXX
+ SG_ n2_fren_konum : 24|16@1+ (0.1,0) [0|6553.5] "%" Vector__XXX
+ SG_ n2_fren_komut : 16|8@1+ (0.5,0) [0|127.5] "%" Vector__XXX
+ SG_ n2_gaz_konum : 0|16@1+ (0.1,0) [0|6553.5] "%" Vector__XXX
+
+BO_ 771 N3_DURUM: 8 N3_Direksiyon
+ SG_ n3_motor_sicaklik : 48|8@1+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ n3_motor_akim : 32|16@1+ (0.001,0) [0|65.535] "A" Vector__XXX
+ SG_ n3_konum_aci : 16|16@1- (0.01,0) [-327.68|327.67] "deg" Vector__XXX
+ SG_ n3_komut_aci : 0|16@1- (0.01,0) [-327.68|327.67] "deg" Vector__XXX
+
+BO_ 772 N4_DURUM: 8 N4_On_panel
+ SG_ n4_cpu_yuk : 24|8@1+ (0.5,0) [0|127.5] "%" Vector__XXX
+ SG_ n4_sicaklik : 16|8@1+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ n4_rail_5v : 0|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+
+BO_ 773 N5_DURUM: 8 N5_Arka_ayd
+ SG_ n5_role_sicaklik : 32|8@1+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ n5_led_akim : 16|16@1+ (0.001,0) [0|65.535] "A" Vector__XXX
+ SG_ n5_rail_5v : 0|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+
+BO_ 774 N6_DURUM: 8 N6_Ana_kart
+ SG_ n6_dongu_suresi : 40|16@1+ (0.01,0) [0|655.35] "ms" Vector__XXX
+ SG_ n6_sicaklik : 32|8@1+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ n6_rail_5v : 16|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ n6_rail_12v : 0|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+
+BO_ 784 MOTOR_DURUM: 8 Motor_sur_0000
+ SG_ m_sicaklik : 48|8@1+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ m_gerilim : 32|16@1+ (0.01,0) [0|655.35] "V" Vector__XXX
+ SG_ m_akim : 16|16@1- (0.1,0) [-3276.8|3276.7] "A" Vector__XXX
+ SG_ m_teker_rpm : 0|16@1- (0.1,0) [-3276.8|3276.7] "rpm" Vector__XXX
+
+BO_ 800 BMS_DURUM: 8 BMS
+ SG_ bms_sicaklik : 48|8@1+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ bms_hucre_fark : 32|16@1+ (1,0) [0|65535] "mV" Vector__XXX
+ SG_ bms_akim : 16|16@1- (0.1,0) [-3276.8|3276.7] "A" Vector__XXX
+ SG_ bms_gerilim : 0|16@1+ (0.01,0) [0|655.35] "V" Vector__XXX
+
+BO_ 16 N6_SAFETY_CMD: 8 N6_Ana_kart
+ SG_ CRC8 : 56|8@1+ (1,0) [0|255] ""  N1_On_ayd,N2_Pedal,N3_Direksiyon,N4_On_panel,N5_Arka_ayd
+ SG_ AliveCounter : 48|4@1+ (1,0) [0|15] ""  N1_On_ayd,N2_Pedal,N3_Direksiyon,N4_On_panel,N5_Arka_ayd
+ SG_ LostNodeMask : 16|8@1+ (1,0) [0|255] ""  N1_On_ayd,N2_Pedal,N3_Direksiyon,N4_On_panel,N5_Arka_ayd
+ SG_ SafeReason : 8|8@1+ (1,0) [0|255] ""  N1_On_ayd,N2_Pedal,N3_Direksiyon,N4_On_panel,N5_Arka_ayd
+ SG_ ReducedModeReq : 4|1@1+ (1,0) [0|1] ""  N1_On_ayd,N2_Pedal,N3_Direksiyon,N4_On_panel,N5_Arka_ayd
+ SG_ AutoMode : 3|1@1+ (1,0) [0|1] ""  N1_On_ayd,N2_Pedal,N3_Direksiyon,N4_On_panel,N5_Arka_ayd
+ SG_ DeadManOk : 2|1@1+ (1,0) [0|1] ""  N1_On_ayd,N2_Pedal,N3_Direksiyon,N4_On_panel,N5_Arka_ayd
+ SG_ EStopActive : 1|1@1+ (1,0) [0|1] ""  N1_On_ayd,N2_Pedal,N3_Direksiyon,N4_On_panel,N5_Arka_ayd
+ SG_ SafeStateReq : 0|1@1+ (1,0) [0|1] ""  N1_On_ayd,N2_Pedal,N3_Direksiyon,N4_On_panel,N5_Arka_ayd
+
+BO_ 32 STEER_CMD: 8 N6_Ana_kart
+ SG_ CRC8 : 56|8@1+ (1,0) [0|255] ""  N3_Direksiyon
+ SG_ AliveCounter : 48|4@1+ (1,0) [0|15] ""  N3_Direksiyon
+ SG_ SteerEnable : 16|1@1+ (1,0) [0|1] ""  N3_Direksiyon
+ SG_ SteerTargetDeg : 0|16@1- (0.01,0) [-40|40] "deg"  N3_Direksiyon
+
+BO_ 33 BRAKE_CMD: 8 N6_Ana_kart
+ SG_ CRC8 : 56|8@1+ (1,0) [0|255] ""  N2_Pedal
+ SG_ AliveCounter : 48|4@1+ (1,0) [0|15] ""  N2_Pedal
+ SG_ BrakeEnable : 16|1@1+ (1,0) [0|1] ""  N2_Pedal
+ SG_ BrakeTargetPct : 0|16@1+ (0.1,0) [0|100] "%"  N2_Pedal
+
+BO_ 34 PC_DRIVE_REQ: 8 PC_ROS2
+ SG_ CRC8 : 56|8@1+ (1,0) [0|255] ""  N6_Ana_kart
+ SG_ AliveCounter : 48|4@1+ (1,0) [0|15] ""  N6_Ana_kart
+ SG_ ReqBrakePct : 32|16@1+ (0.1,0) [0|100] "%"  N6_Ana_kart
+ SG_ ReqThrottlePct : 16|16@1+ (0.1,0) [0|100] "%"  N6_Ana_kart
+ SG_ ReqSteerDeg : 0|16@1- (0.01,0) [-40|40] "deg"  N6_Ana_kart
+
+BO_ 64 N2_PEDAL_FB: 8 N2_Pedal
+ SG_ AliveCounter : 48|4@1+ (1,0) [0|15] ""  N6_Ana_kart,PC_ROS2
+ SG_ BackupReady : 46|1@1+ (1,0) [0|1] ""  N6_Ana_kart,PC_ROS2
+ SG_ BrakeSupplyOk : 45|1@1+ (1,0) [0|1] ""  N6_Ana_kart,PC_ROS2
+ SG_ FootSwitch : 44|1@1+ (1,0) [0|1] ""  N6_Ana_kart,PC_ROS2
+ SG_ LimitB : 43|1@1+ (1,0) [0|1] ""  N6_Ana_kart,PC_ROS2
+ SG_ LimitA : 42|1@1+ (1,0) [0|1] ""  N6_Ana_kart,PC_ROS2
+ SG_ BrakeCurrentA : 30|12@1+ (0.02,-40) [-40|40] "A"  N6_Ana_kart,PC_ROS2
+ SG_ BrakePosPct : 20|10@1+ (0.1,0) [0|100] "%"  N6_Ana_kart,PC_ROS2
+ SG_ BrakePedalPct : 10|10@1+ (0.1,0) [0|100] "%"  N6_Ana_kart,PC_ROS2
+ SG_ ThrottlePedalPct : 0|10@1+ (0.1,0) [0|100] "%"  N6_Ana_kart,PC_ROS2
+
+BO_ 65 N3_STEER_FB: 8 N3_Direksiyon
+ SG_ AliveCounter : 48|4@1+ (1,0) [0|15] ""  N6_Ana_kart,PC_ROS2
+ SG_ LimitSw2 : 45|1@1+ (1,0) [0|1] ""  N6_Ana_kart,PC_ROS2
+ SG_ LimitSw1 : 44|1@1+ (1,0) [0|1] ""  N6_Ana_kart,PC_ROS2
+ SG_ SteerCurrentA : 32|12@1+ (0.02,-40) [-40|40] "A"  N6_Ana_kart,PC_ROS2
+ SG_ SteerWheelPotDeg : 16|16@1- (0.01,0) [-40|40] "deg"  N6_Ana_kart,PC_ROS2
+ SG_ SteerPosDeg : 0|16@1- (0.01,0) [-40|40] "deg"  N6_Ana_kart,PC_ROS2
+
+BO_ 80 N4_PANEL_IN: 8 N4_On_panel
+ SG_ AliveCounter : 48|4@1+ (1,0) [0|15] ""  N6_Ana_kart
+ SG_ ManualSw : 8|1@1+ (1,0) [0|1] ""  N6_Ana_kart
+ SG_ AutoSw : 7|1@1+ (1,0) [0|1] ""  N6_Ana_kart
+ SG_ WiperSw : 6|1@1+ (1,0) [0|1] ""  N6_Ana_kart
+ SG_ DeadManSw : 5|1@1+ (1,0) [0|1] ""  N6_Ana_kart
+ SG_ HazardSw : 4|1@1+ (1,0) [0|1] ""  N6_Ana_kart
+ SG_ ForwardReverseSw : 3|1@1+ (1,0) [0|1] ""  N6_Ana_kart
+ SG_ HeadlampSw : 2|1@1+ (1,0) [0|1] ""  N6_Ana_kart
+ SG_ RightSignalSw : 1|1@1+ (1,0) [0|1] ""  N6_Ana_kart
+ SG_ LeftSignalSw : 0|1@1+ (1,0) [0|1] ""  N6_Ana_kart
+
+BO_ 256 N6_LIGHT_CMD: 8 N6_Ana_kart
+ SG_ CRC8 : 56|8@1+ (1,0) [0|255] ""  N1_On_ayd,N5_Arka_ayd
+ SG_ AliveCounter : 48|4@1+ (1,0) [0|15] ""  N1_On_ayd,N5_Arka_ayd
+ SG_ Underglow : 7|1@1+ (1,0) [0|1] ""  N1_On_ayd,N5_Arka_ayd
+ SG_ RearLamp : 6|1@1+ (1,0) [0|1] ""  N1_On_ayd,N5_Arka_ayd
+ SG_ StopLamp : 5|1@1+ (1,0) [0|1] ""  N1_On_ayd,N5_Arka_ayd
+ SG_ Hazard : 4|1@1+ (1,0) [0|1] ""  N1_On_ayd,N5_Arka_ayd
+ SG_ RightInd : 3|1@1+ (1,0) [0|1] ""  N1_On_ayd,N5_Arka_ayd
+ SG_ LeftInd : 2|1@1+ (1,0) [0|1] ""  N1_On_ayd,N5_Arka_ayd
+ SG_ Logo : 1|1@1+ (1,0) [0|1] ""  N1_On_ayd,N5_Arka_ayd
+ SG_ Headlamp : 0|1@1+ (1,0) [0|1] ""  N1_On_ayd,N5_Arka_ayd
+
+BO_ 257 N1_LIGHT_STATUS: 4 N1_On_ayd
+ SG_ AliveCounter : 8|4@1+ (1,0) [0|15] ""  N6_Ana_kart
+ SG_ MosfetOut : 7|1@1+ (1,0) [0|1] ""  N6_Ana_kart
+ SG_ Relay6 : 6|1@1+ (1,0) [0|1] ""  N6_Ana_kart
+ SG_ Relay5 : 5|1@1+ (1,0) [0|1] ""  N6_Ana_kart
+ SG_ Relay4 : 4|1@1+ (1,0) [0|1] ""  N6_Ana_kart
+ SG_ Relay3 : 3|1@1+ (1,0) [0|1] ""  N6_Ana_kart
+ SG_ Relay2 : 2|1@1+ (1,0) [0|1] ""  N6_Ana_kart
+ SG_ Relay1 : 1|1@1+ (1,0) [0|1] ""  N6_Ana_kart
+
+BO_ 258 N5_LIGHT_STATUS: 4 N5_Arka_ayd
+ SG_ AliveCounter : 8|4@1+ (1,0) [0|15] ""  N6_Ana_kart
+ SG_ MosfetOut : 7|1@1+ (1,0) [0|1] ""  N6_Ana_kart
+ SG_ Relay6 : 6|1@1+ (1,0) [0|1] ""  N6_Ana_kart
+ SG_ Relay5 : 5|1@1+ (1,0) [0|1] ""  N6_Ana_kart
+ SG_ Relay4 : 4|1@1+ (1,0) [0|1] ""  N6_Ana_kart
+ SG_ Relay3 : 3|1@1+ (1,0) [0|1] ""  N6_Ana_kart
+ SG_ Relay2 : 2|1@1+ (1,0) [0|1] ""  N6_Ana_kart
+ SG_ Relay1 : 1|1@1+ (1,0) [0|1] ""  N6_Ana_kart
+
+BO_ 259 N4_DISPLAY_1: 8 N6_Ana_kart
+ SG_ NodeHealthMask : 24|8@1+ (1,0) [0|255] ""  N4_On_panel
+ SG_ DriveMode : 16|2@1+ (1,0) [0|3] ""  N4_On_panel
+ SG_ SocPct : 8|8@1+ (0.5,0) [0|100] "%"  N4_On_panel
+ SG_ SpeedKmh : 0|8@1+ (0.5,0) [0|127.5] "km/h"  N4_On_panel
+
+BO_ 260 N4_DISPLAY_2: 8 PC_ROS2
+ SG_ DiagScore : 16|8@1+ (0.004,0) [0|1.02] ""  N4_On_panel,N6_Ana_kart
+ SG_ DiagEvidence : 12|2@1+ (1,0) [0|3] ""  N4_On_panel,N6_Ana_kart
+ SG_ DiagCauseCode : 4|8@1+ (1,0) [0|255] ""  N4_On_panel,N6_Ana_kart
+ SG_ DiagAffectedNode : 0|4@1+ (1,0) [0|15] ""  N4_On_panel,N6_Ana_kart
+
+BO_ 97 HB_N1: 2 N1_On_ayd
+ SG_ AliveCounter : 12|4@1+ (1,0) [0|15] ""  N6_Ana_kart
+ SG_ FaultBits : 3|9@1+ (1,0) [0|511] ""  N6_Ana_kart
+ SG_ State : 0|3@1+ (1,0) [0|7] ""  N6_Ana_kart
+
+BO_ 98 HB_N2: 2 N2_Pedal
+ SG_ AliveCounter : 12|4@1+ (1,0) [0|15] ""  N6_Ana_kart
+ SG_ FaultBits : 3|9@1+ (1,0) [0|511] ""  N6_Ana_kart
+ SG_ State : 0|3@1+ (1,0) [0|7] ""  N6_Ana_kart
+
+BO_ 99 HB_N3: 2 N3_Direksiyon
+ SG_ AliveCounter : 12|4@1+ (1,0) [0|15] ""  N6_Ana_kart
+ SG_ FaultBits : 3|9@1+ (1,0) [0|511] ""  N6_Ana_kart
+ SG_ State : 0|3@1+ (1,0) [0|7] ""  N6_Ana_kart
+
+BO_ 100 HB_N4: 2 N4_On_panel
+ SG_ AliveCounter : 12|4@1+ (1,0) [0|15] ""  N6_Ana_kart
+ SG_ FaultBits : 3|9@1+ (1,0) [0|511] ""  N6_Ana_kart
+ SG_ State : 0|3@1+ (1,0) [0|7] ""  N6_Ana_kart
+
+BO_ 101 HB_N5: 2 N5_Arka_ayd
+ SG_ AliveCounter : 12|4@1+ (1,0) [0|15] ""  N6_Ana_kart
+ SG_ FaultBits : 3|9@1+ (1,0) [0|511] ""  N6_Ana_kart
+ SG_ State : 0|3@1+ (1,0) [0|7] ""  N6_Ana_kart
+
+BO_ 102 HB_N6: 2 N6_Ana_kart
+ SG_ AliveCounter : 12|4@1+ (1,0) [0|15] ""  N1_On_ayd,N2_Pedal,N3_Direksiyon,N4_On_panel,N5_Arka_ayd
+ SG_ FaultBits : 3|9@1+ (1,0) [0|511] ""  N1_On_ayd,N2_Pedal,N3_Direksiyon,N4_On_panel,N5_Arka_ayd
+ SG_ State : 0|3@1+ (1,0) [0|7] ""  N1_On_ayd,N2_Pedal,N3_Direksiyon,N4_On_panel,N5_Arka_ayd
+
+BO_ 1537 DIAG_B_N1: 8 N1_On_ayd
+ SG_ UptimeMin : 48|16@1+ (1,0) [0|65535] "min"  PC_ROS2
+ SG_ RejectedFrames : 40|8@1+ (1,0) [0|255] ""  PC_ROS2
+ SG_ RxErrCnt : 32|8@1+ (1,0) [0|255] ""  PC_ROS2
+ SG_ TxErrCnt : 24|8@1+ (1,0) [0|255] ""  PC_ROS2
+ SG_ Rail5VIso : 12|12@1+ (0.002,0) [0|8.19] "V"  PC_ROS2
+ SG_ Rail3V3 : 0|12@1+ (0.001,0) [0|4.095] "V"  PC_ROS2
+
+BO_ 1538 DIAG_B_N2: 8 N2_Pedal
+ SG_ UptimeMin : 48|16@1+ (1,0) [0|65535] "min"  PC_ROS2
+ SG_ RejectedFrames : 40|8@1+ (1,0) [0|255] ""  PC_ROS2
+ SG_ RxErrCnt : 32|8@1+ (1,0) [0|255] ""  PC_ROS2
+ SG_ TxErrCnt : 24|8@1+ (1,0) [0|255] ""  PC_ROS2
+ SG_ Rail5VIso : 12|12@1+ (0.002,0) [0|8.19] "V"  PC_ROS2
+ SG_ Rail3V3 : 0|12@1+ (0.001,0) [0|4.095] "V"  PC_ROS2
+
+BO_ 1539 DIAG_B_N3: 8 N3_Direksiyon
+ SG_ UptimeMin : 48|16@1+ (1,0) [0|65535] "min"  PC_ROS2
+ SG_ RejectedFrames : 40|8@1+ (1,0) [0|255] ""  PC_ROS2
+ SG_ RxErrCnt : 32|8@1+ (1,0) [0|255] ""  PC_ROS2
+ SG_ TxErrCnt : 24|8@1+ (1,0) [0|255] ""  PC_ROS2
+ SG_ Rail5VIso : 12|12@1+ (0.002,0) [0|8.19] "V"  PC_ROS2
+ SG_ Rail3V3 : 0|12@1+ (0.001,0) [0|4.095] "V"  PC_ROS2
+
+BO_ 1540 DIAG_B_N4: 8 N4_On_panel
+ SG_ UptimeMin : 48|16@1+ (1,0) [0|65535] "min"  PC_ROS2
+ SG_ RejectedFrames : 40|8@1+ (1,0) [0|255] ""  PC_ROS2
+ SG_ RxErrCnt : 32|8@1+ (1,0) [0|255] ""  PC_ROS2
+ SG_ TxErrCnt : 24|8@1+ (1,0) [0|255] ""  PC_ROS2
+ SG_ Rail5VIso : 12|12@1+ (0.002,0) [0|8.19] "V"  PC_ROS2
+ SG_ Rail3V3 : 0|12@1+ (0.001,0) [0|4.095] "V"  PC_ROS2
+
+BO_ 1541 DIAG_B_N5: 8 N5_Arka_ayd
+ SG_ UptimeMin : 48|16@1+ (1,0) [0|65535] "min"  PC_ROS2
+ SG_ RejectedFrames : 40|8@1+ (1,0) [0|255] ""  PC_ROS2
+ SG_ RxErrCnt : 32|8@1+ (1,0) [0|255] ""  PC_ROS2
+ SG_ TxErrCnt : 24|8@1+ (1,0) [0|255] ""  PC_ROS2
+ SG_ Rail5VIso : 12|12@1+ (0.002,0) [0|8.19] "V"  PC_ROS2
+ SG_ Rail3V3 : 0|12@1+ (0.001,0) [0|4.095] "V"  PC_ROS2
+
+BO_ 1542 DIAG_B_N6: 8 N6_Ana_kart
+ SG_ UptimeMin : 48|16@1+ (1,0) [0|65535] "min"  PC_ROS2
+ SG_ RejectedFrames : 40|8@1+ (1,0) [0|255] ""  PC_ROS2
+ SG_ RxErrCnt : 32|8@1+ (1,0) [0|255] ""  PC_ROS2
+ SG_ TxErrCnt : 24|8@1+ (1,0) [0|255] ""  PC_ROS2
+ SG_ Rail5VIso : 12|12@1+ (0.002,0) [0|8.19] "V"  PC_ROS2
+ SG_ Rail3V3 : 0|12@1+ (0.001,0) [0|4.095] "V"  PC_ROS2
+
+BO_ 2147485953 VESC_STATUS_1: 8 VESC
+ SG_ Duty : 55|16@0- (0.001,0) [-32.768|32.767] ""  N6_Ana_kart,PC_ROS2
+ SG_ CurrentA : 39|16@0- (0.1,0) [-3276.8|3276.7000000000003] "A"  N6_Ana_kart,PC_ROS2
+ SG_ ERPM : 7|32@0- (1,0) [-2147483648|2147483647] "rpm"  N6_Ana_kart,PC_ROS2
+
+BO_ 2147487745 VESC_STATUS_4: 8 VESC
+ SG_ PidPos : 55|16@0- (0.02,0) [-655.36|655.34] ""  PC_ROS2
+ SG_ CurrentInA : 39|16@0- (0.1,0) [-3276.8|3276.7000000000003] "A"  PC_ROS2
+ SG_ TempMotorC : 23|16@0- (0.1,0) [-3276.8|3276.7000000000003] "degC"  PC_ROS2
+ SG_ TempFetC : 7|16@0- (0.1,0) [-3276.8|3276.7000000000003] "degC"  PC_ROS2
+
+BO_ 2147490561 VESC_STATUS_5: 8 VESC
+ SG_ VinV : 39|16@0- (0.1,0) [-3276.8|3276.7000000000003] "V"  PC_ROS2
+ SG_ Tachometer : 7|32@0- (1,0) [-2147483648|2147483647] ""  PC_ROS2
+
+BO_ 2559590401 DALY_SOC: 8 BMS
+ SG_ SocPct : 55|16@0+ (0.1,0) [0|6553.5] "%"  N6_Ana_kart,PC_ROS2
+ SG_ Current : 39|16@0+ (0.1,-3000) [-3000|3553.5] "A"  N6_Ana_kart,PC_ROS2
+ SG_ GatherVoltage : 23|16@0+ (0.1,0) [0|6553.5] "V"  N6_Ana_kart,PC_ROS2
+ SG_ TotalVoltage : 7|16@0+ (0.1,0) [0|6553.5] "V"  N6_Ana_kart,PC_ROS2
+
+BO_ 2559655937 DALY_CELL_V: 8 BMS
+ SG_ MinCellNo : 47|8@0+ (1,0) [0|255] ""  N6_Ana_kart,PC_ROS2
+ SG_ MinCellmV : 31|16@0+ (1,0) [0|65535] "mV"  N6_Ana_kart,PC_ROS2
+ SG_ MaxCellNo : 23|8@0+ (1,0) [0|255] ""  N6_Ana_kart,PC_ROS2
+ SG_ MaxCellmV : 7|16@0+ (1,0) [0|65535] "mV"  N6_Ana_kart,PC_ROS2
+
+BO_ 2559721473 DALY_TEMP: 8 BMS
+ SG_ MinTempNo : 31|8@0+ (1,0) [0|255] ""  N6_Ana_kart,PC_ROS2
+ SG_ MinTempC : 23|8@0+ (1,-40) [-40|215] "degC"  N6_Ana_kart,PC_ROS2
+ SG_ MaxTempNo : 15|8@0+ (1,0) [0|255] ""  N6_Ana_kart,PC_ROS2
+ SG_ MaxTempC : 7|8@0+ (1,-40) [-40|215] "degC"  N6_Ana_kart,PC_ROS2
+
+BO_ 2559787009 DALY_MOS: 8 BMS
+ SG_ RemainCapmAh : 39|32@0+ (1,0) [0|4294967295] "mAh"  N6_Ana_kart,PC_ROS2
+ SG_ Life : 31|8@0+ (1,0) [0|255] ""  N6_Ana_kart,PC_ROS2
+ SG_ DischargeMos : 23|8@0+ (1,0) [0|255] ""  N6_Ana_kart,PC_ROS2
+ SG_ ChargeMos : 15|8@0+ (1,0) [0|255] ""  N6_Ana_kart,PC_ROS2
+ SG_ State : 7|8@0+ (1,0) [0|255] ""  N6_Ana_kart,PC_ROS2
+
+BO_ 2559852545 DALY_STATUS: 8 BMS
+ SG_ Cycles : 47|16@0+ (1,0) [0|65535] ""  N6_Ana_kart,PC_ROS2
+ SG_ DIO : 39|8@0+ (1,0) [0|255] ""  N6_Ana_kart,PC_ROS2
+ SG_ LoadState : 31|8@0+ (1,0) [0|255] ""  N6_Ana_kart,PC_ROS2
+ SG_ ChargerState : 23|8@0+ (1,0) [0|255] ""  N6_Ana_kart,PC_ROS2
+ SG_ NumTemps : 15|8@0+ (1,0) [0|255] ""  N6_Ana_kart,PC_ROS2
+ SG_ NumCells : 7|8@0+ (1,0) [0|255] ""  N6_Ana_kart,PC_ROS2
+
+BO_ 2560114689 DALY_FAULTS: 8 BMS
+ SG_ FaultByte7 : 63|8@0+ (1,0) [0|255] ""  N6_Ana_kart,PC_ROS2
+ SG_ FaultByte6 : 55|8@0+ (1,0) [0|255] ""  N6_Ana_kart,PC_ROS2
+ SG_ FaultByte5 : 47|8@0+ (1,0) [0|255] ""  N6_Ana_kart,PC_ROS2
+ SG_ FaultByte4 : 39|8@0+ (1,0) [0|255] ""  N6_Ana_kart,PC_ROS2
+ SG_ FaultByte3 : 31|8@0+ (1,0) [0|255] ""  N6_Ana_kart,PC_ROS2
+ SG_ FaultByte2 : 23|8@0+ (1,0) [0|255] ""  N6_Ana_kart,PC_ROS2
+ SG_ FaultByte1 : 15|8@0+ (1,0) [0|255] ""  N6_Ana_kart,PC_ROS2
+ SG_ FaultByte0 : 7|8@0+ (1,0) [0|255] ""  N6_Ana_kart,PC_ROS2
+
+
+
+
+CM_ BO_ 538 "vehicle.c::veh_build_status_frame";
+CM_ SG_ 538 gpu "Jetson'dan 'G' (0-15)";
+CM_ SG_ 538 cpu "Jetson'dan 'C' (0-15)";
+CM_ SG_ 538 temp "hic doldurulmuyor (hep 0)";
+CM_ SG_ 538 vel "(int)|v[m/s]| / 2, 15'te doyar";
+CM_ SG_ 538 volt "hic doldurulmuyor (hep 0)";
+CM_ SG_ 538 amp "hic doldurulmuyor (hep 0)";
+CM_ SG_ 538 battery "hic doldurulmuyor (hep 0)";
+CM_ SG_ 538 steering_value "direksiyon KOMUTU, 127 orta, 0 tam sag, 255 tam sol";
+CM_ SG_ 538 right_signal "mod 2'de hic set edilmez";
+CM_ SG_ 538 left_signal "mod 2'de hic set edilmez";
+CM_ SG_ 538 car_mode "0 kumanda, 1 pedal, 2 PID";
+CM_ BO_ 2015 "gonderen ve periyot VARSAYIM (kodda yok)";
+CM_ SG_ 2015 steering_pot "direksiyon potansiyometresi (olcum)";
+CM_ SG_ 2015 k_car_mode "bayt 0 = package1 yerlesimi";
+CM_ BO_ 16 "Highest-priority safety command broadcast by N6";
+CM_ SG_ 16 CRC8 "CRC8 SAE J1850 (poly 0x1D) over bytes 0-6 and data ID (E2E)";
+CM_ SG_ 16 AliveCounter "Alive counter, incremented every transmission (E2E)";
+CM_ SG_ 16 LostNodeMask "bit n-1 = heartbeat of node Nn missing";
+CM_ SG_ 16 SafeReason "bit0 E-stop, bit1 dead-man, bit2 heartbeat loss, bit3 command loss, bit4 CRC/alive error, bit5 node fault";
+CM_ SG_ 16 ReducedModeReq "optional request from diagnosis (N6 decides)";
+CM_ SG_ 16 AutoMode "0 manual, 1 autonomous";
+CM_ SG_ 16 SafeStateReq "1 = all nodes go to safe state (throttle neutral + brake)";
+CM_ BO_ 32 "Steering set-point N6 -> N3";
+CM_ SG_ 32 CRC8 "CRC8 SAE J1850 (poly 0x1D) over bytes 0-6 and data ID (E2E)";
+CM_ SG_ 32 AliveCounter "Alive counter, incremented every transmission (E2E)";
+CM_ BO_ 33 "Brake-actuator set-point N6 -> N2";
+CM_ SG_ 33 CRC8 "CRC8 SAE J1850 (poly 0x1D) over bytes 0-6 and data ID (E2E)";
+CM_ SG_ 33 AliveCounter "Alive counter, incremented every transmission (E2E)";
+CM_ BO_ 34 "Drive request from the ROS2-CAN bridge (50 Hz) to N6";
+CM_ SG_ 34 CRC8 "CRC8 SAE J1850 (poly 0x1D) over bytes 0-6 and data ID (E2E)";
+CM_ SG_ 34 AliveCounter "Alive counter, incremented every transmission (E2E)";
+CM_ BO_ 64 "Pedal and brake feedback";
+CM_ SG_ 64 BackupReady "YEDEK_HAZIR inverted (supercap >= 10 V)";
+CM_ SG_ 64 BrakeSupplyOk "GUC_VAR inverted";
+CM_ BO_ 65 "Steering feedback";
+CM_ BO_ 80 "Driver-panel switch states";
+CM_ BO_ 256 "Lighting command";
+CM_ SG_ 256 CRC8 "CRC8 SAE J1850 (poly 0x1D) over bytes 0-6 and data ID (E2E)";
+CM_ SG_ 256 AliveCounter "Alive counter, incremented every transmission (E2E)";
+CM_ BO_ 257 "Actual relay / output states";
+CM_ BO_ 258 "Actual relay / output states";
+CM_ BO_ 259 "Display data 1";
+CM_ SG_ 259 NodeHealthMask "bit n-1 = node Nn healthy";
+CM_ BO_ 260 "Diagnosis result for the driver display";
+CM_ SG_ 260 DiagEvidence "0 none, 1 undetermined, 2 probable, 3 confirmed";
+CM_ SG_ 260 DiagAffectedNode "0 none, 1-6 N1-N6, 7 motor, 8 BMS";
+CM_ BO_ 97 "Heartbeat of N1";
+CM_ SG_ 97 FaultBits "L1 fault flags";
+CM_ SG_ 97 State "0 init,1 normal,2 degraded,3 safe,4 fault";
+CM_ BO_ 98 "Heartbeat of N2";
+CM_ SG_ 98 FaultBits "L1 fault flags";
+CM_ SG_ 98 State "0 init,1 normal,2 degraded,3 safe,4 fault";
+CM_ BO_ 99 "Heartbeat of N3";
+CM_ SG_ 99 FaultBits "L1 fault flags";
+CM_ SG_ 99 State "0 init,1 normal,2 degraded,3 safe,4 fault";
+CM_ BO_ 100 "Heartbeat of N4";
+CM_ SG_ 100 FaultBits "L1 fault flags";
+CM_ SG_ 100 State "0 init,1 normal,2 degraded,3 safe,4 fault";
+CM_ BO_ 101 "Heartbeat of N5";
+CM_ SG_ 101 FaultBits "L1 fault flags";
+CM_ SG_ 101 State "0 init,1 normal,2 degraded,3 safe,4 fault";
+CM_ BO_ 102 "Heartbeat of N6";
+CM_ SG_ 102 FaultBits "L1 fault flags";
+CM_ SG_ 102 State "0 init,1 normal,2 degraded,3 safe,4 fault";
+CM_ BO_ 1537 "Communication and supply health of N1";
+CM_ SG_ 1537 RejectedFrames "CRC/alive rejections since last DIAG";
+CM_ BO_ 1538 "Communication and supply health of N2";
+CM_ SG_ 1538 RejectedFrames "CRC/alive rejections since last DIAG";
+CM_ BO_ 1539 "Communication and supply health of N3";
+CM_ SG_ 1539 RejectedFrames "CRC/alive rejections since last DIAG";
+CM_ BO_ 1540 "Communication and supply health of N4";
+CM_ SG_ 1540 RejectedFrames "CRC/alive rejections since last DIAG";
+CM_ BO_ 1541 "Communication and supply health of N5";
+CM_ SG_ 1541 RejectedFrames "CRC/alive rejections since last DIAG";
+CM_ BO_ 1542 "Communication and supply health of N6";
+CM_ SG_ 1542 RejectedFrames "CRC/alive rejections since last DIAG";
+CM_ BO_ 2147485953 "VESC CAN_PACKET_STATUS (id 1)";
+CM_ BO_ 2147487745 "VESC CAN_PACKET_STATUS_4";
+CM_ BO_ 2147490561 "VESC CAN_PACKET_STATUS_5";
+CM_ BO_ 2559590401 "Daly BMS data ID 0x90 (verify with bus capture)";
+CM_ BO_ 2559655937 "Daly BMS data ID 0x91 (verify with bus capture)";
+CM_ BO_ 2559721473 "Daly BMS data ID 0x92 (verify with bus capture)";
+CM_ BO_ 2559787009 "Daly BMS data ID 0x93 (verify with bus capture)";
+CM_ BO_ 2559852545 "Daly BMS data ID 0x94 (verify with bus capture)";
+CM_ BO_ 2560114689 "Daly BMS data ID 0x98 (verify with bus capture)";
+BA_DEF_ BU_  "SystemNodeLongSymbol" STRING ;
+BA_DEF_ BO_  "GenMsgCycleTime" INT 0 65535;
+BA_DEF_DEF_  "SystemNodeLongSymbol" "";
+BA_DEF_DEF_  "GenMsgCycleTime" 0;
+BA_ "SystemNodeLongSymbol" BU_ Motor_sur_0000 "Motor_sur";
+BA_ "SystemNodeLongSymbol" BU_ Motor_sur_0000 "Motor_sur";
+BA_ "GenMsgCycleTime" BO_ 538 50;
+BA_ "GenMsgCycleTime" BO_ 2015 50;
+BA_ "GenMsgCycleTime" BO_ 769 100;
+BA_ "GenMsgCycleTime" BO_ 770 100;
+BA_ "GenMsgCycleTime" BO_ 771 100;
+BA_ "GenMsgCycleTime" BO_ 772 100;
+BA_ "GenMsgCycleTime" BO_ 773 100;
+BA_ "GenMsgCycleTime" BO_ 774 100;
+BA_ "GenMsgCycleTime" BO_ 784 100;
+BA_ "GenMsgCycleTime" BO_ 800 100;
+BA_ "GenMsgCycleTime" BO_ 16 20;
+BA_ "GenMsgCycleTime" BO_ 32 20;
+BA_ "GenMsgCycleTime" BO_ 33 20;
+BA_ "GenMsgCycleTime" BO_ 34 20;
+BA_ "GenMsgCycleTime" BO_ 64 20;
+BA_ "GenMsgCycleTime" BO_ 65 20;
+BA_ "GenMsgCycleTime" BO_ 80 50;
+BA_ "GenMsgCycleTime" BO_ 256 100;
+BA_ "GenMsgCycleTime" BO_ 257 100;
+BA_ "GenMsgCycleTime" BO_ 258 100;
+BA_ "GenMsgCycleTime" BO_ 259 100;
+BA_ "GenMsgCycleTime" BO_ 260 100;
+BA_ "GenMsgCycleTime" BO_ 97 100;
+BA_ "GenMsgCycleTime" BO_ 98 100;
+BA_ "GenMsgCycleTime" BO_ 99 100;
+BA_ "GenMsgCycleTime" BO_ 100 100;
+BA_ "GenMsgCycleTime" BO_ 101 100;
+BA_ "GenMsgCycleTime" BO_ 102 100;
+BA_ "GenMsgCycleTime" BO_ 1537 500;
+BA_ "GenMsgCycleTime" BO_ 1538 500;
+BA_ "GenMsgCycleTime" BO_ 1539 500;
+BA_ "GenMsgCycleTime" BO_ 1540 500;
+BA_ "GenMsgCycleTime" BO_ 1541 500;
+BA_ "GenMsgCycleTime" BO_ 1542 500;
+BA_ "GenMsgCycleTime" BO_ 2147485953 20;
+BA_ "GenMsgCycleTime" BO_ 2147487745 100;
+BA_ "GenMsgCycleTime" BO_ 2147490561 100;
+BA_ "GenMsgCycleTime" BO_ 2559590401 1000;
+BA_ "GenMsgCycleTime" BO_ 2559655937 1000;
+BA_ "GenMsgCycleTime" BO_ 2559721473 1000;
+BA_ "GenMsgCycleTime" BO_ 2559787009 1000;
+BA_ "GenMsgCycleTime" BO_ 2559852545 1000;
+BA_ "GenMsgCycleTime" BO_ 2560114689 1000;
+
+
+
+
